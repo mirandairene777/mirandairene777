@@ -236,13 +236,12 @@ Ongoing team mobile app ([Flo Tracker](https://github.com/mirandairene777/flo-tr
 
 <div align="center">
 
-![GitHub Stats](https://vercel.app)
+![GitHub Streak](https://demolab.com)
 
-![Top Languages](https://vercel.app)
+[![Activity Graph](https://vercel.app)](https://github.com)
 
 </div>
 
----
 
 ## 🌌 `08 // UNEXPLORED TERRITORIES`
 
